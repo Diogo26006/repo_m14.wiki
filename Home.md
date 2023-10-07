@@ -14,7 +14,7 @@ Consiste em 7 Sprints:
 
 * Sprint03 — [Definição dos requisitos](https://github.com/Diogo26006/repo_m14/wiki/SP03.Defini%C3%A7%C3%A3o-dos-requisitos)
 
-* Sprint04 — [Planeamento Inicial do Projeto](SP04.)
+* Sprint04 — [Planeamento Inicial do Projeto](https://github.com/Diogo26006/repo_m14/wiki/SP04.Planeamento-Inicial-do-Projeto)
 
 * Sprint05 — [Sprint de Desenvolvimento 01](SP05.SprintDev)
 
