@@ -23,5 +23,5 @@ Consiste em 7 Sprints:
 * Sprint07 — [Sprint de Desenvolvimento 03](SP07.SprintDev)
 
 
-## Notes:
+## Notas:
 Os diagramas UML foram construidos com a utilização do software [Visual Paradigm](https://www.visual-paradigm.com/).
