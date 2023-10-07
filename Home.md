@@ -18,9 +18,9 @@ Consiste em 7 Sprints:
 
 * Sprint05 — [Sprint de Desenvolvimento 01](https://github.com/Diogo26006/repo_m14/wiki/SP05.Sprint-de-Desenvolvimento-01)
 
-* Sprint06 — [Sprint de Desenvolvimento 02](SP06.SprintDev)
+* Sprint06 — [Sprint de Desenvolvimento 02](https://github.com/Diogo26006/repo_m14/wiki/SP06.Sprint-de-Desenvolvimento-02)
 
-* Sprint07 — [Sprint de Desenvolvimento 03](SP07.SprintDev)
+* Sprint07 — [Sprint de Desenvolvimento 03](https://github.com/Diogo26006/repo_m14/wiki/SP07.Sprint-de-Desenvolvimento-03)
 
 
 ## Notas:
