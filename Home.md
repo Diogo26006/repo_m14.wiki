@@ -16,7 +16,7 @@ Consiste em 7 Sprints:
 
 * Sprint04 — [Planeamento Inicial do Projeto](https://github.com/Diogo26006/repo_m14/wiki/SP04.Planeamento-Inicial-do-Projeto)
 
-* Sprint05 — [Sprint de Desenvolvimento 01](SP05.SprintDev)
+* Sprint05 — [Sprint de Desenvolvimento 01](https://github.com/Diogo26006/repo_m14/wiki/SP05.Sprint-de-Desenvolvimento-01)
 
 * Sprint06 — [Sprint de Desenvolvimento 02](SP06.SprintDev)
 
