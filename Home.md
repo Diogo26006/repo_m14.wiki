@@ -1,1 +1,27 @@
 Bem-vindo à wiki do repo_m14!
+
+# Residencias Universitárias
+
+O objetivo deste projeto é criar uma solução de software abrangente para a gestão eficiente de uma residência universitária. O sistema visa melhorar a experiência dos residentes, simplificar a administração da residência e oferecer funcionalidades que tornem a vida na residência mais conveniente.
+
+![Residencia Universitaria Ipca](https://ipca.pt/wp-content/uploads/2022/07/b-cric-e1659108226625.jpg)
+
+Consiste em 7 Sprints:
+
+* Sprint01 — [Visão do produto](https://github.com/ricardosilva21A/repos_m14/wiki/SP01.Vis%C3%A3o-do-produto)
+
+* Sprint02 — [Definição do negócio](https://github.com/ricardosilva21A/repos_m14/wiki/SP02.Defini%C3%A7%C3%A3o-do-neg%C3%B3cio)
+
+* Sprint03 — [Definição dos requisitos](https://github.com/ricardosilva21A/repos_m14/wiki/SP03.Defini%C3%A7%C3%A3o-dos-requisitos)
+
+* Sprint04 — [Planeamento Inicial do Projeto](SP04.ProjectPlan.md)
+
+* Sprint05 — [Sprint de Desenvolvimento 01](SP05.SprintDev)
+
+* Sprint06 — [Sprint de Desenvolvimento 02](SP06.SprintDev)
+
+* Sprint07 — [Sprint de Desenvolvimento 03](SP07.SprintDev)
+
+
+## Notes:
+Os diagramas UML foram construidos com a utilização do software [Visual Paradigm](https://www.visual-paradigm.com/).
