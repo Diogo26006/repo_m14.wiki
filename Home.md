@@ -12,7 +12,7 @@ Consiste em 7 Sprints:
 
 * Sprint02 — [Definição do negócio](https://github.com/Diogo26006/repo_m14/wiki/SP02.Defini%C3%A7%C3%A3o-do-neg%C3%B3cio)
 
-* Sprint03 — [Definição dos requisitos]
+* Sprint03 — [Definição dos requisitos](https://github.com/Diogo26006/repo_m14/wiki/SP03.Defini%C3%A7%C3%A3o-dos-requisitos)
 
 * Sprint04 — [Planeamento Inicial do Projeto](SP04.)
 
