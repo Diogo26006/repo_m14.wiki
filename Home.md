@@ -23,5 +23,6 @@ Consiste em 7 Sprints:
 * Sprint07 — [Sprint de Desenvolvimento 03](https://github.com/Diogo26006/repo_m14/wiki/SP07.Sprint-de-Desenvolvimento-03)
 
 
+
 ## Notas:
 Os diagramas UML foram construidos com a utilização do software [Visual Paradigm](https://www.visual-paradigm.com/).
